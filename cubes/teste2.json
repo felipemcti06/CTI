@@ -1,11 +1,13 @@
 {
 	"@type":"Cube",
 	"Name":"teste2",
-	"Dimensions@odata.bind":
+	"Dimensions":
 	[
-		"Dimensions('ALL.D.Year')",
-		"Dimensions('ALL.D.Account_Line')"
-	],
-	"Rules":"",
-	"Views@Code.links":[]
+		{
+			"@id":"Dimensions('ALL.D.Year')"
+		},
+        {
+            "@id":"Dimensions('ALL.D.Account_Line')"
+        }
+	]
 }
